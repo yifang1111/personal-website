@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title"><span class="typewriter">Hi, I'm <span class="highlight">Yi Fang Wang</span></span></h1>
+                <p class="hero-subtitle">Data Science Master's Student @ NTU</p>
+                <div class="hero-buttons">
+                    <a href="https://drive.google.com/file/d/11hPZJmnDFa2iPFvvJU4x21t9jaLtigin/view" class="btn btn-primary">CV</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            I'm a Data Science Master's student at National Taiwan University with over 3 years of research experience in computer vision, deep learning, and machine learning. 
+                            I have worked on diverse AI projects and am recognized for being thorough, responsible, and curious, with a strong drive for continuous learning and exploration.
+                        </p>  
+                        <div class="skills">
+                            <h3>Skills</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">C</span>
+                                <span class="skill-tag">C++</span>
+                                <span class="skill-tag">R</span>
+                                <span class="skill-tag">MATLAB</span>
+                                <span class="skill-tag">PyTorch</span>
+                                <span class="skill-tag">3D Computer Vison</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/profile.jpg" alt="Yi Fang Wang" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date-location">
+                            <div class="timeline-date">Sept 2022 - Present</div>
+                            <div class="timeline-location">Taipei, Taiwan</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>National Taiwan University</h3>
+                            <h4>MS in Data Science</h4>
+                            <ul class="timeline-bullets">
+                                <li><strong>Related Courses:</strong> Machine learning, Applied Deep Learning, Deep Learning for Computer Vision, 3D Computer Vision with Deep Learning Applications, From SQL to NoSQL Database Management system</li>
+                                <li><strong>Project:</strong> AI-based Human Motion Recognition System for Clinical Applications (Collaborative subproject with NTU-PT)
+                                    <ul class="timeline-sub-bullets">
+                                        <li>Built a 3D human pose estimation pipeline by extracting 2D keypoints using MediaPipe and applying triangulation; evaluated and visualized sit-to-stand and walking poses against Vicon</li>
+                                        <li>Conducted experiments on monocular 3D human pose estimation models (PoseFormer, RIE, Ray3D)</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Advisor:</strong> Prof. Pei-Yuan, Wu / Prof. Jun-Cheng, Chen</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date-location">
+                            <div class="timeline-date">July 2023 - Aug 2023</div>
+                            <div class="timeline-location">Hsinchu, Taiwan</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Taiwan Semiconductor Manufacturing Company</h3>
+                            <h4>Engineer Intern in Artificial Intelligence Technology Department</h4>
+                            <ul class="timeline-bullets">
+                                <li>Discovered highly correlated macroeconomic indicators for revenue growth rate</li>
+                                <li>Built ML/DL models (CNN, BiLSTM, CNN-BiLSTM-ECA) for predicting inflection point of YoY</li>
+                                <li>Entered final competition of Corporate Planning Associate interns</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date-location">
+                            <div class="timeline-date">Sept 2018 - June 2022</div>
+                            <div class="timeline-location">Hsinchu, Taiwan</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>National Tsing Hua University</h3>
+                            <h4>BS in Interdisciplinary Program of Management and Technology</h4>
+                            <ul class="timeline-bullets">
+                                <li><strong>Independent Study:</strong> Researched in emotion recognition on AffectNet using Faster R-CNN, with ablation study on various cropping strategies for input data features</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-date-location">
+                            <div class="timeline-date">July 2021 - Aug 2021</div>
+                            <div class="timeline-location">Taipei, Taiwan</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>CTBC Bank</h3>
+                            <h4>Engineer Intern</h4>
+                            <ul class="timeline-bullets">
+                                <li>Filtered stock pools through data processing using TEJ Pro and Yahoo Finance data</li>
+                                <li>Used LSTM + GNN for stock price prediction and optimization, then utilized Factor Model for asset allocation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/hn-sac.jpg" alt="HN-SAC Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://drive.google.com/file/d/1If1c5PkKyZtJ5oQj2ZVr9Ne0Vb900GAp/view" class="project-overlay-icon" target="_blank">
+                                    <i class="fas fa-file-pdf"></i>
+                                </a>
+                                <a href="https://github.com/yifang1111/DRL_Final" class="project-overlay-icon" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>HN-SAC: Incorporating Hyper Networks with SAC for Continual Learning</h3>
+                            <p>
+                                Demonstrated HyperNetwork+SAC outperformed Single-task, Continual, and EWC on continual learning metrics.                          </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">Deep RL</span>
+                                <span class="tech-tag">SAC</span>
+                                <span class="tech-tag">HyperNetwork</span>
+                                <span class="tech-tag">Continual Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/ucb-streamicl.png" alt="UCB-StreamICL Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://drive.google.com/file/d/11O0GR3mAXsHz2z9S7-Vb2g5zigdyxAfS/view" class="project-overlay-icon" target="_blank">
+                                    <i class="fas fa-file-pdf"></i>
+                                </a>
+                                <a href="https://github.com/yifang1111/streambench-final-project-team16" class="project-overlay-icon" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>UCB-StreamICL: Transforming Multi-Agent Systems into More Powerful Single-Agent Systems Online</h3>
+                            <p>
+                                Developed improvement mechanisms for StreamBench, including kNN-LM for RAG and QLoRA-based fine-tuning with supervised learning and PPO.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">LLM</span>
+                                <span class="tech-tag">RAG</span>
+                                <span class="tech-tag">QLoRA</span>
+                                <span class="tech-tag">PPO</span>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/omni.jpg" alt="Omnidirectional Convolution Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://drive.google.com/file/d/1zk4rvtawxf3vbzC_Etgy60dTbEHlKiqA/view" class="project-overlay-icon" target="_blank">
+                                    <i class="fas fa-file-pdf"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Light-weighted Omnidirectional Convolution with Encoding </h3>
+                            <p>
+                                Experimented on the Stanford 2D3D dataset using a custom Spherical Encoding UNet to handle high-latitude distortions in segmentation.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">PyTorch</span>
+                                <span class="tech-tag">Computer Vision</span>
+                                <span class="tech-tag">UNet</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/sad-slam.png" alt="SAD-SLAM Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://drive.google.com/file/d/1Jk_JTG6rylYTqE5OmN8HImspTpld64Qd/view" class="project-overlay-icon" target="_blank">
+                                    <i class="fas fa-file-pdf"></i>
+                                </a>
+                                <a href="https://github.com/yifang1111/SAD-SLAM" class="project-overlay-icon" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>SAD-SLAM: Sign-Agnostic Dynamic SLAM</h3>
+                            <p>
+                                Improved the performance of NICE-SLAM (CVPR 2022) in mapping and tracking by incorporating sign-agnostic optimization on the decoder for more accurate 3D reconstruction.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pytorch</span>
+                                <span class="tech-tag">SLAM</span>
+                                <span class="tech-tag">3D Reconstruction</span>
+                                <span class="tech-tag">Computer Vision</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/notist.png" alt="Notist App Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://github.com/Notist-Software-Studio/Notist" class="project-overlay-icon" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Notist - Shared Learning Resources App</h3>
+                            <p>
+                                Developed the front-end in Kotlin and designed Figma prototypes based on user surveys.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Kotlin</span>
+                                <span class="tech-tag">Android</span>
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/happiness.png" alt="World Happiness Report Project" style="width: 100%; height: 100%; object-fit: cover;">
+                            <div class="project-overlay">
+                                <a href="https://project313339.shinyapps.io/World_happiness_report/" class="project-overlay-icon" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>World Happiness Report - Interactive Data Analysis Website</h3>
+                            <p>
+                                Performed regression analysis to assess key factors in a happiness index model and presented the results through an interactive R Shiny application.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">R</span>
+                                <span class="tech-tag">R Shiny</span>
+                                <span class="tech-tag">Data Analysis</span>
+                                <span class="tech-tag">Regression</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p>
+                            I'm always interested in new opportunities and exciting projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>yifangwang1111@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+886-975-052462</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Taipei, Taiwan</span>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/yifang1111" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="mailto:yifangwang1111@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Yi Fang Wang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
