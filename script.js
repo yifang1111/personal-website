@@ -258,5 +258,5 @@ if (document.readyState === 'loading') {
 else {
     init();
 }
-// Export for potential module usage
-export { validateForm, isValidEmail };
+// // Export for potential module usage
+// export { validateForm, isValidEmail };
